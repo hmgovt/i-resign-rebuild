@@ -8,9 +8,9 @@ legacySource: "uk/letters/dungconjuring_resign.asp"
 <h1 class="letters"> Dung-Conjuring Assistant Runner from London is Misunderstood</h1>
 
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Illicit dung conjuring</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Witness Protection Programme</p>
  <div class="letter">
 		  <p>
@@ -20,7 +20,7 @@ legacySource: "uk/letters/dungconjuring_resign.asp"
           <p>My behaviour is an honest and all-too-human expression of my most inner self, but I concede it is difficult for many people to understand. </p>
           <p>To many, I'm just a dirty bastard and it is with these sentiments in mind that I must take my leave. </p>
           <p>One last thing, I am definitely NOT responsible for those curious stains on the curtains. </p>
-          <p><img height="64" src="/inc_images/images/resigned/dungconjuring_sig.gif" width="116"></p>
+          <p><img src="/images/dungconjuring_sig.gif" alt="Dungconjuring sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

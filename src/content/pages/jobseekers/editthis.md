@@ -19,7 +19,7 @@ legacySource: "uk/jobseekers/editthis.asp"
 
             <div class="reedFormHeader">
                 <div class="reedFormLogo">
-                    <a href="http://www.reed.co.uk/default.aspx?WT.mc_id=iresign" title="Go to Reed.co.uk" target="_blank"><img src="/inc_images/home-reed-logo.gif" alt="Reed.co.uk" border="0" /></a>
+                    <a href="http://www.reed.co.uk/default.aspx?WT.mc_id=iresign" title="Go to Reed.co.uk" target="_blank"></a>
                 </div>
                 <h2>Search Jobs</h2>
             </div>

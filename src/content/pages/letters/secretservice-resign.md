@@ -7,9 +7,9 @@ legacySource: "uk/letters/secretservice_resign.asp"
 
 <h1 class="letters"> Paranoia for the Secret Service Agent from Idaho</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Because I'm scared</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Run and hide</p>
 
  <div class="letter">
@@ -23,7 +23,7 @@ legacySource: "uk/letters/secretservice_resign.asp"
           <p>So, it has come to my attention through this catalogue of deceit that you have been lying to me for all these years. What are you going to tell me next? That aliens do exist? That Abraham Lincoln was a pimp? That the Pope is Catholic? Don't be ridiculous. </p>
           <p>Anyway, I'm handing in my notice as of now. I have submitted my badge and gun to my partner, Silky and I've hired on of those cars from NASA on a long lease. Neither you or your hit-men will ever find me so don't even bother trying. </p>
           <p>All the best (which means all the worst) </p>
-          <p><img height="64" src="/inc_images/images/resigned/secretservice_sig.gif" width="116"></p>
+          <p><img src="/images/secretservice_sig.gif" alt="Secretservice sig" width="116" height="64" loading="lazy" decoding="async"></p>
 
  </div>
 

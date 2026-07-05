@@ -1,8 +1,17 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { sections } from '../lib/sections';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'i-resign.com',
+  url: Astro.site?.toString(),
+  description: "Resignation letters, career advice and tools for people thinking about quitting.",
+};
 ---
 <BaseLayout title="Home" description="i-resign.com — resignation letters, career advice and tools for people thinking about quitting.">
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <h1>Where someone just quit your next job.</h1>
   <p>
     i-resign.com has been helping people resign with a bit more style since 2000 —

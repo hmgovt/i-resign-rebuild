@@ -7,9 +7,9 @@ legacySource: "uk/letters/curator_resign.asp"
 
 <h1 class="letters"> Curator from Solihull Grits Teeth and Quits</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  To save a collection of antique Koala teeth</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  I'm going to Australia to search for more authentic specimens</p>
 
  <div class="letter">
@@ -22,7 +22,7 @@ legacySource: "uk/letters/curator_resign.asp"
           <p>Finally, I should mention that I've decided to emigrate and join my nephew in Alice Springs. You have often heard me speak of him - he runs the orthodontist clinic there which caters, at this time, for humans only. I hope to find him some marsupial clients while I'm out there and see some original specimens in their natural habitat. </p>
           <p>It's been great knowing you Bob and I shall miss the old place. Try not to worry about next year's expenditure too much. It's about time our old friend the tooth fairy visited us again. </p>
           <p>Kind regards, </p>
-          <p><img height="64" src="/inc_images/images/resigned/curator_sig.gif" width="116"></p>
+          <p><img src="/images/curator_sig.gif" alt="Curator sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

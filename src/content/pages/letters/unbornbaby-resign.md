@@ -8,9 +8,9 @@ legacySource: "uk/letters/unbornbaby_resign.asp"
 <h1 class="letters"> Baby, Soon to be born from London, Quits Womb</h1>
 
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Impending birth</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Bawl, poo, gurgle, puke</p>
 
  <div class="letter">

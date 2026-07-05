@@ -7,9 +7,9 @@ legacySource: "uk/letters/bohemian_resign.asp"
 
 <h1 class="letters"> Training Officer from Hebdon Bridge Goes Bohemian</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Sick of doing the same training day in day out and having 'Dodgems' Managers</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Tour America and Canada in a camper van for 12-18 months, and develop my new word game WORINGO TM.</p>
 		  <p><em>BOHEMIAN </em> (n. A person with artistic or literary interests who disregards conventional standards of behavior. ) </p>
 		  <p><em>RHAPSODY </em> (n. Exalted or excessively enthusiastic expression of feeling in speech or writing) </p>
@@ -73,7 +73,7 @@ legacySource: "uk/letters/bohemian_resign.asp"
   No-one really matters <br/>
   No-one really matters to B. <br/>
   Anyway your Shares grows.. </p>
-          <p><img height="64" src="/inc_images/images/resigned/bohemian_sig.gif" width="116"></p>
+          <p><img src="/images/bohemian_sig.gif" alt="Bohemian sig" width="116" height="64" loading="lazy" decoding="async"></p>
 
 </div>
 

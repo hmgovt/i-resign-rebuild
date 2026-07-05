@@ -37,7 +37,7 @@ legacySource: "uk/letters/retraction_letters.asp"
 
 				<br/>
 
-    	        <img src="/inc_images/signature.gif" width="161" height="64"></p>
+    	        </p>
 
       	</div>
 
@@ -79,7 +79,7 @@ legacySource: "uk/letters/retraction_letters.asp"
 			<p>
 				Yours sincerely,
 				<br/>
-                <img src="/inc_images/signature.gif" width="161" height="64">
+                
            	</p>
 
 		</div>
@@ -116,7 +116,7 @@ legacySource: "uk/letters/retraction_letters.asp"
 
             <p>
 				Yours sincerely,<br/>
-                <img src="/inc_images/signature.gif" width="161" height="64">
+                
             </p>
 
 

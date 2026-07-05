@@ -39,7 +39,7 @@ legacySource: "uk/letters/jobletters.asp"
 
       <h2>1. <a name="No1"></a>Thank You For Interview I</h2>
 
-	  <!-- <p><img src="../../images/printer.gif" width="21" height="18" alt="print" border="0" hspace="0"><a href="javascript://"  onClick="window.open('thankyouletter1form.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toobar=yes');return false;"><strong>Personalise, preview and print</strong></a></p>-->
+	  <!-- <p><a href="javascript://"  onClick="window.open('thankyouletter1form.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toobar=yes');return false;"><strong>Personalise, preview and print</strong></a></p>-->
 
       <div class="letter">
 		<p>Dear <strong>&lt;Boss's Name&gt;</strong>,</p>
@@ -58,7 +58,7 @@ legacySource: "uk/letters/jobletters.asp"
 
 		<p>Sincerely,</p> <br/>
 		<br/>
-                <img src="/inc_images/signature.gif" width="161" height="64"></p>
+                </p>
 
 
       </div>
@@ -68,7 +68,7 @@ legacySource: "uk/letters/jobletters.asp"
 
 
       <h2>2. <a name="No2"></a>Thank You For Interview II</h2>
-	  <!-- <p><img src="../../images/printer.gif" width="21" height="18" alt="print" border="0" hspace="0"><a href="javascript://"  onClick="window.open('thankyouletter2form.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toolbar=yes');return false;"><strong>Personalise, preview and print</strong></a></p>-->
+	  <!-- <p><a href="javascript://"  onClick="window.open('thankyouletter2form.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toolbar=yes');return false;"><strong>Personalise, preview and print</strong></a></p>-->
 
       <div class="letter">
 
@@ -88,7 +88,7 @@ legacySource: "uk/letters/jobletters.asp"
 		<p>Sincerely,</p> <br/>
 		<br/>
 
-                <img src="/inc_images/signature.gif" width="161" height="64">
+                
               </p>
 
       </div>
@@ -98,7 +98,7 @@ legacySource: "uk/letters/jobletters.asp"
 
 
       <h2>3. <a name="No3"></a>Acknowledge Job Offer</h2>
-	  <!-- <p><img src="../../images/printer.gif" width="21" height="18" alt="print" border="0" hspace="0"><a href="javascript://"  onClick="window.open('acknowledgeofferletterform.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toolbar=yes');return false;"><strong>Personalise, preview and print</strong></a></p>-->
+	  <!-- <p><a href="javascript://"  onClick="window.open('acknowledgeofferletterform.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toolbar=yes');return false;"><strong>Personalise, preview and print</strong></a></p>-->
       <div class="letter">
               <p>Dear <strong>&lt;Boss's Name&gt;</strong>,</p>
 
@@ -113,7 +113,7 @@ legacySource: "uk/letters/jobletters.asp"
 			<p>Sincerely,</p> <br/>
 			<br/>
 
-                <img src="/inc_images/signature.gif" width="161" height="64">
+                
               </p>
 
       </div>
@@ -124,7 +124,7 @@ legacySource: "uk/letters/jobletters.asp"
 
 
 	        <h2>4. <a name="No4"></a>Rejection of Job Offer</h2>
-			<!-- <p><img src="../../images/printer.gif" width="21" height="18" alt="print" border="0" hspace="0"><a href="javascript://"  onClick="window.open('rejectionletterform.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toolbar=yes');return false;"><strong>Personalise, preview and print</strong></a></p>-->
+			<!-- <p><a href="javascript://"  onClick="window.open('rejectionletterform.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toolbar=yes');return false;"><strong>Personalise, preview and print</strong></a></p>-->
       <div class="letter">
 			<p>Dear <strong>&lt;Boss's Name&gt;</strong>,</p>
 
@@ -138,7 +138,7 @@ legacySource: "uk/letters/jobletters.asp"
 
               <p>Sincerely,<br/><br/>
 
-                <img src="/inc_images/signature.gif" width="161" height="64">
+                
               </p>
 
       </div>
@@ -147,7 +147,7 @@ legacySource: "uk/letters/jobletters.asp"
 
 
 	        <h2>5. <a name="No5"></a>Acceptance of Job Offer</h2>
-			<!-- <p><img src="../../images/printer.gif" width="21" height="18" alt="print" border="0" hspace="0"><a href="javascript://"  onClick="window.open('acceptanceletterform.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toolbar=yes');return false;"><strong>Personalise, preview and print</strong></a></p> -->
+			<!-- <p><a href="javascript://"  onClick="window.open('acceptanceletterform.asp?','newswin','resizable=yes,width=500,height=540,scrollbars=yes,toolbar=yes');return false;"><strong>Personalise, preview and print</strong></a></p> -->
       <div class="letter">
 
 			<p>Dear <strong>&lt;Boss's Name&gt;</strong>,</p>
@@ -163,7 +163,7 @@ legacySource: "uk/letters/jobletters.asp"
 
 			<p>Sincerely,</p> <br/>
 			<br/>
-                <img src="/inc_images/signature.gif" width="161" height="64">
+                
               </p>
 
       </div>

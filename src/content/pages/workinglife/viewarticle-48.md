@@ -14,7 +14,7 @@ legacySource: "uk/workinglife/viewarticle_48.asp"
 		<p><span class="searchTitle">Location </span><br/>
   Washington DC, USA </p>
 		<p><span class="searchTitle">Salary &amp; Perks </span><br/>
-            <img height="100" src="/images/president.jpg" width="99">
+            <img src="/images/president.jpg" alt="President" width="99" height="100" loading="lazy" decoding="async">
         <ul>
           <li>$200,000 (not including a non-taxable $50,000 expense account)
           <li>Presidential jumbo jet
@@ -42,7 +42,7 @@ legacySource: "uk/workinglife/viewarticle_48.asp"
               <p><span class="searchTitle">Location </span><br/>
       A country estate, magnificent town house or luxury apartment, probably in Europe </p>
               <p><span class="searchTitle">Salary &amp; Perks <br/>
-            </span><img height="100" src="/images/stately.jpg" width="157"></p>
+            </span><img src="/images/stately.jpg" alt="Stately" width="157" height="100" loading="lazy" decoding="async"></p>
           <li>A true member of the landed gentry would never reveal his or her private income. However, being able to live off the interest on the interest from your family's accumulated wealth means that money will not be a worry
           <li>An entry in Who's Who?
           <li>Automatic upgrade to First Class seats in planes, trains, theatres and restaurants
@@ -70,7 +70,7 @@ legacySource: "uk/workinglife/viewarticle_48.asp"
               <p><span class="searchTitle">Location </span><br/>
       Anywhere from a filthy shed in the outskirts of Bucharest to a sun-blessed beach in the Maldives </p>
               <p><span class="searchTitle">Salary &amp; Perks </span><br/>
-                  <img height="100" src="/images/porn.jpg" width="117"></p>
+                  <img src="/images/porn.jpg" alt="Porn" width="117" height="100" loading="lazy" decoding="async"></p>
           <li>Once you've got to the top of the greasy career pole, you can name your own price
           <li>Owner of an imaginative and amusing name
           <li>Lots of sex in many different positions
@@ -99,7 +99,7 @@ legacySource: "uk/workinglife/viewarticle_48.asp"
               <p><span class="searchTitle">Location </span><br/>
       It certainly helps if you succeed in becoming successful globally, so a lot of travel may be necessary </p>
               <p><span class="searchTitle">Salary &amp; Perks </span><br/>
-                  <img height="105" src="/images/wigout.jpg" width="100"></p>
+                  <img src="/images/wigout.jpg" alt="Wigout" width="100" height="105" loading="lazy" decoding="async"></p>
           <li>Get it right and ultimate fame and fortune are certain
           <li>Your fame guarantees opportunities to side-step into other careers if the records stop selling
           <li>Limitless drink, drugs, travel
@@ -130,7 +130,7 @@ legacySource: "uk/workinglife/viewarticle_48.asp"
               <p><span class="searchTitle">Location </span><br/>
       Anywhere with laboratory facilities. This could include a lunar base, rickety old shed or imposing, gun-studded corporate facility </p>
               <p><span class="searchTitle">Salary &amp; Perks </span><br/>
-                  <img height="100" src="/images/bomb.jpg" width="100"></p>
+                  <img src="/images/bomb.jpg" alt="Bomb" width="100" height="100" loading="lazy" decoding="async"></p>
           <li>Unless you win a Nobel Prize (about $943,000 or &pound;646,000) or your discoveries have serious commercial applications, the pay may not be great, but you will be wined and dined by the great and good.
           <li>Books will be written about you, you will be welcome at society dinner tables
           <li>The unique satisfaction that follows single-handedly expanding the boundaries of the known universe
@@ -157,7 +157,7 @@ legacySource: "uk/workinglife/viewarticle_48.asp"
               <p><span class="searchTitle">Location </span><br/>
       Two types of mystic: Those who walk the earth spreading the good word to all who will listen and those who live a life of ascetic but blissful isolation in the wilderness. Take your pick. </p>
               <p><span class="searchTitle">Salary &amp; Perks </span><br/>
-                  <img height="91" src="/images/om.gif" width="99"></p>
+                  <img src="/images/om.gif" alt="Om" width="99" height="91" loading="lazy" decoding="async"></p>
           <li>If you have a loyal flock, every material need will hopefully be catered for
           <li>Spiritual wholeness
           <li>Immaterial well-being

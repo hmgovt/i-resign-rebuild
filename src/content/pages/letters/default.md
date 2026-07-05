@@ -130,7 +130,7 @@ situations (moving on, notice waivers, going back to college, and more).</p>
           </h3>
           <ul>
         <li><a href="/letters/yousucks-resign/">Singaporean employee criticises boss, idiot wife.</a>
-          <br/>"You sucks <img src="../../images/oops.gif" width="113" height="10" border="0" alt="Ooops. Company Name"> & you stink like rotten pig."</li>
+          <br/>"You sucks  & you stink like rotten pig."</li>
 <li><a href="/letters/blackmail-resign/">Arseholes Squeezed Out Edinburgh Software Engineer</a>
           <br/>"peanuts ... monkeys..."</li>
 <li><a href="/letters/arrogance-resign/">Cashier from London Knows Only Way is Up From Bottom</a>

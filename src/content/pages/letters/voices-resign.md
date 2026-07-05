@@ -7,9 +7,9 @@ legacySource: "uk/letters/voices_resign.asp"
 
 <h1 class="letters"> The Voices Speak to Radio Sales Director from Newcastle</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  The voices gave me a kick in the right direction</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Roam the planet in search of rogue follicles</p>
 
  <div class="letter">
@@ -22,7 +22,7 @@ legacySource: "uk/letters/voices_resign.asp"
           <p>Anyway, thanks for the good times and the stray hairs that have made my collection so worthwhile. </p>
           <p>Yours truly, </p>
           <p>B L </p>
-          <p><img height="64" src="/inc_images/images/resigned/voices_sig.gif" width="116"></p>
+          <p><img src="/images/voices_sig.gif" alt="Voices sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

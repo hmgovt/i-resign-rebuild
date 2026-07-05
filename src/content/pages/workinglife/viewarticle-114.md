@@ -13,7 +13,7 @@ legacySource: "uk/workinglife/viewarticle_114.asp"
 		<p>
         <table cellspacing="0" cellpadding="2">
           <tr>
-            <td valign="top" align="middle"><img height="238" alt="The Rocketship" src="/images/rocketship.jpg" width="150"></td>
+            <td valign="top" align="middle"><img src="/images/rocketship.jpg" alt="Rocketship" width="150" height="238" loading="lazy" decoding="async"></td>
           </tr>
         </table>
         <p><span class="searchTitle">The regime</span>: Three distinct stages can be discerned in the lifetime of a Rocketship. In the early days, all employees, whatever their age, ability or background, will be united by a common sense of purpose: they are all working towards taking whatever is in their collective imagination and bringing it into an undeserving world. At this point, money is so abundant that a lot of energy is put into the effort of spending it in ever more ludicrous and pointless ways. This is the Launch stage.
@@ -34,7 +34,7 @@ legacySource: "uk/workinglife/viewarticle_114.asp"
         <p>
         <table cellspacing="0" cellpadding="2">
           <tr>
-            <td valign="top" align="middle"><img height="109" alt="The Biscuit Club" src="/images/biscuit.jpg" width="200"></td>
+            <td valign="top" align="middle"><img src="/images/biscuit.jpg" alt="Biscuit" width="200" height="109" loading="lazy" decoding="async"></td>
           </tr>
           <tr>
             <td valign="top" align="char"></td>

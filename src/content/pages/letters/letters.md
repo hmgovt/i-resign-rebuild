@@ -33,11 +33,11 @@ And not returning</div></td>
 <h2>1. Straight to the Point resignation letter
     </h2>
     <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-	  <p><a href="/letters/res-letter-form/"><img src="/inc_images/images/shortletter.gif" width="425" height="226" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>    <hr size="1" noshade/>
+	  <p><a href="/letters/res-letter-form/"></a></p>    <hr size="1" noshade/>
 <h2>2. <a name="No2"></a>Moving to another company
     resignation letter</h2>
     <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-  	  <p><a href="/letters/res-letter-form/"><img src="/inc_images/images/moveletter.gif" width="425" height="406" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>    
+  	  <p><a href="/letters/res-letter-form/"></a></p>    
 
 <a name="No3"></a>		
 
@@ -46,11 +46,11 @@ And not returning</div></td>
 <h2>3. Waiver of Notice Period
 resignation letter    </h2>
     <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-      <p><a href="/letters/res-letter-form/"><img src="/inc_images/images/waiverletter.gif" width="425" height="526" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>    <hr size="1" noshade/>
+      <p><a href="/letters/res-letter-form/"></a></p>    <hr size="1" noshade/>
 <h2>4. <a name="No4"></a>Going back to College
 resignation letter    </h2>
     <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-	  <p><a href="/letters/res-letter-form/"><img src="/inc_images/images/collegeletter.gif" width="425" height="466" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>    
+	  <p><a href="/letters/res-letter-form/"></a></p>    
 
 <a name="No5"></a>		
 
@@ -58,11 +58,11 @@ resignation letter    </h2>
 <h2>5. Extension of Notice Period
     resignation letter</h2>
     <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-	  <p><a href="/letters/res-letter-form/"><img src="/inc_images/images/extendletter.gif" width="425" height="306" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>    <hr size="1" noshade/>
+	  <p><a href="/letters/res-letter-form/"></a></p>    <hr size="1" noshade/>
 <h2>6. <a name="No6"></a>Request Shorter Notice Period
     resignation letter</h2>
     <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-      <p><a href="/letters/res-letter-form/"><img src="/inc_images/images/reduceletter.gif" width="425" height="527" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>    
+      <p><a href="/letters/res-letter-form/"></a></p>    
 
 <a name="No7"></a>		
 
@@ -71,10 +71,10 @@ resignation letter    </h2>
 <h2>7. No Written Contract
 resignation letter    </h2>
     <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-	  <p><a href="/letters/res-letter-form/"><img src="/inc_images/images/noletter.gif" width="425" height="326" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>    <hr size="1" noshade/>
+	  <p><a href="/letters/res-letter-form/"></a></p>    <hr size="1" noshade/>
 <h2>8. <a name="No8"></a>Leaving to have a Baby resignation letter</h2>
 	  <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-	  <p><a href="/letters/res-letter-form/"><img src="/inc_images/images/babyletter.gif" width="425" height="410" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>   
+	  <p><a href="/letters/res-letter-form/"></a></p>   
 
 <a name="No9"></a>		
 
@@ -82,4 +82,4 @@ resignation letter    </h2>
 <h2>9. Leaving due to Sickness
 resignation letter    </h2>
     <div class="printerBullet"><a href="/letters/res-letter-form/"><strong>Personalize, preview and print</strong></a></div>
-			  <a href="/letters/res-letter-form/"><img src="/inc_images/images/sickletter.gif" width="425" height="410" border="0"></a><img src="/inc_images/images/signature.gif" width="161" height="64"></p>
+			  <a href="/letters/res-letter-form/"></a></p>

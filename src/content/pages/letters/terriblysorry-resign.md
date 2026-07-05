@@ -7,9 +7,9 @@ legacySource: "uk/letters/terriblysorry_resign.asp"
 
 <h1 class="letters"> Sorry Editor's Assistant from London Resigns. Sorry.</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
- Well, I didn't really want to go, but I had to. Sorry <img height="5" src="/images/clear.gif" width="1"> </p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
+ Well, I didn't really want to go, but I had to. Sorry  </p>
+		  <p> <strong>What are you going to do next? </strong><br/>
 
  I, yes, I've found a job much closer to the tube. It's not that the other one was too far, but the new one is much closer.
 </p>
@@ -23,7 +23,7 @@ legacySource: "uk/letters/terriblysorry_resign.asp"
           <p>I found my position very challenging, for the most part. Especially the folding and licking. I've really begun to appreciate the simple nobility of the postage stamp. It's great to know that those three years of Philosophy weren't wasted!! I think they have a franking machine at my new job. Sometimes going to the cake shop in the afternoon was fun too!! </p>
           <p>I hope I haven't left you in a hole, and that you have good luck finding a replacement. If you want any help, then don't hesitate to call me. It's great to be needed!! </p>
           <p>Love </p>
-          <p><img height="64" src="/inc_images/images/resigned/terriblysorry_sig.gif" width="116"></p>
+          <p><img src="/images/terriblysorry_sig.gif" alt="Terriblysorry sig" width="116" height="64" loading="lazy" decoding="async"></p>
           <p>P.S. Love to your Mum </p>
  </div>
 

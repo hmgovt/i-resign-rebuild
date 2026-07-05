@@ -7,9 +7,9 @@ legacySource: "uk/letters/spy_resign.asp"
 
 <h1 class="letters"> Janitor/Spy from Milton Keynes Shops KGB Boss, Gives Notice</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  My boss was a KGB agent</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Take a skiing holiday and then chase some more spies.</p>
 
 
@@ -21,7 +21,7 @@ legacySource: "uk/letters/spy_resign.asp"
           <p>Luckily my years watching Bond Movies and reading "Amateur Spy Monthly" have served me well and I was easily able gather evidence: the twice-weekly visits to Mrs. Biggins' House of Easy Virtue - a safe house if ever there was one; your known associations with Cambridge Graduates; the limp; unnecessary queuing at the bakery; your predilection for borscht and tearful viewing of the Battleship Potemkin. These habits alone would have been enough for me to have you arrested, but sending the plans for the North Sea gas tunnels to "Submarine Commander Boris" was your final mistake. </p>
           <p>By the time you read this, the unmarked cars will be at your door and I will be sharing a martini with your pretty young assistant, Tatiana Shagdalova. </p>
           <p>Yours, </p>
-          <p><img height="64" src="/inc_images/images/resigned/spy_sig.gif" width="116"></p>
+          <p><img src="/images/spy_sig.gif" alt="Spy sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

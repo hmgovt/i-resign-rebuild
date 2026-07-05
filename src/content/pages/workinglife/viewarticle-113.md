@@ -12,7 +12,7 @@ legacySource: "uk/workinglife/viewarticle_113.asp"
 		<p>
         <table cellspacing="0" cellpadding="2">
           <tr>
-            <td valign="top" align="middle"><img height="135" alt="The War Room" src="/images/war_room.jpg" width="180"></td>
+            <td valign="top" align="middle"><img src="/images/war_room.jpg" alt="War room" width="180" height="135" loading="lazy" decoding="async"></td>
           </tr>
           <tr>
             <td valign="top" align="char">"Sure, I know it's tempting but whatever you do, do not press THIS button..." </td>
@@ -30,7 +30,7 @@ legacySource: "uk/workinglife/viewarticle_113.asp"
         <p>
         <table cellspacing="0" cellpadding="2">
           <tr>
-            <td valign="top" align="middle"><img height="180" alt="The War Room" src="/images/personal.jpg" width="120"></td>
+            <td valign="top" align="middle"><img src="/images/personal.jpg" alt="Personal" width="120" height="180" loading="lazy" decoding="async"></td>
           </tr>
           <tr>
             <td valign="top" align="char">"Hey! Is that coffee billable?" </td>

@@ -8,9 +8,9 @@ legacySource: "uk/letters/nononononono_resign.asp"
 <h1 class="letters"> Artist from London Produces Critically Derided Resignation Piece</h1>
 
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Aesthetic differences of opinion</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Set up my own studio where I am my only critic</p>
 
  <div class="letter">
@@ -18,7 +18,7 @@ legacySource: "uk/letters/nononononono_resign.asp"
   Dear M </p>
           <p>No, No, No, No, No, No, No, No, No. </p>
           <p>I quit. </p>
-          <p><img height="64" src="/inc_images/images/resigned/nono_sig.gif" width="116"></p>
+          <p><img src="/images/nono_sig.gif" alt="Nono sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

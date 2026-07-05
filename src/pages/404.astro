@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { sections } from '../lib/sections';
+---
+<BaseLayout title="Page not found" description="This page doesn't exist — try one of the sections below.">
+  <h1>Page not found</h1>
+  <p>
+    That page doesn't exist on the rebuilt site — it may be one of the old
+    ASP pages that hasn't been migrated, or the address has changed.
+  </p>
+  <ul>
+    {sections.map((s) => <li><a href={`/${s.slug}/`}>{s.title}</a></li>)}
+  </ul>
+</BaseLayout>

@@ -9,9 +9,9 @@ legacySource: "uk/letters/2minutes_resign.asp"
 
 
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Couldn't take the crap any longer</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
 
 
  Teach little rugrats
@@ -26,7 +26,7 @@ legacySource: "uk/letters/2minutes_resign.asp"
                         <p>It is now time for me to move on and I have accepted a position as a garbage person. This decision was quite easy and took little consideration. However, I am confident that this new role represents a step up from this piece of crap job. </p>
                         <p>I wish the company would go to pieces and hope one day you too will realise that you cannot manage your way out of a paper bag. </p>
                         <p>Glad to be gone, </p>
-                        <p><img height="64" src="/inc_images/images/resigned/2minutes_sig.gif" width="116"></p></td>
+                        <p><img src="/images/2minutes_sig.gif" alt="2minutes sig" width="116" height="64" loading="lazy" decoding="async"></p></td>
 
 		</div>
 

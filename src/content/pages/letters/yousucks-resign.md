@@ -7,15 +7,15 @@ legacySource: "uk/letters/yousucks_resign.asp"
 
 <h1 class="letters"> Singaporean employee criticises boss, idiot wife</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Because my CEO SUCKS...</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Meditation on Himalayas
             <br/>
 </p>
  <div class="letter">
 
-		  <p>Dear <img height="10" alt="Ooops. Company Name" src="/images/oops.gif" width="113">, </p>
+		  <p>Dear , </p>
           <p>This is to inform you that "you sucks". <br/>
   Especially when you tell me that you &amp; your dear wife thinks that I wont be able to do sales for this company. <br/>
   When you tell P and other students that they didn't have Tapanyaki dishes because they cannot afford it. <br/>
@@ -32,17 +32,17 @@ legacySource: "uk/letters/yousucks_resign.asp"
   When you add all your airfares, golf and dinner expenses to the company's account. <br/>
   When you take your idiot wife to the concerts &amp; conferences sponsored by our company. <br/>
   When you appoint your idiot wife chief financial officer (who does not even know how to calculate percentages). <br/>
-  When you try to tell me that I have to extend my visiting card to the client I am visiting (For gods sake <img height="10" alt="Ooops. Company Name" src="/images/oops.gif" width="113"> - I have done an MBA!). <br/>
+  When you try to tell me that I have to extend my visiting card to the client I am visiting (For gods sake  - I have done an MBA!). <br/>
   <br/>
   Finally, I have to say that this place has eaten one year of my life and I am fully responsible for it, but you are the one who makes everyone's life miserable. <br/>
-  You sucks <img height="10" alt="Ooops. Company Name" src="/images/oops.gif" width="113"> &amp; you stink like rotten pig. <br/>
+  You sucks  &amp; you stink like rotten pig. <br/>
   Hate is a small word to describe my feeling for you. <br/>
   Hope to see you bankrupt soon (which is inevitable). <br/>
   I am resigning... <br/>
   Submitted with due hatred <br/>
   <br/>
   SK
-          <p><img height="64" src="/inc_images/images/resigned/pentium130_sig.gif" width="116"></p>
+          <p><img src="/images/pentium130_sig.gif" alt="Pentium130 sig" width="116" height="64" loading="lazy" decoding="async"></p>
   </div>
 
   

@@ -7,9 +7,9 @@ legacySource: "uk/letters/satansfootsoldiers_resign.asp"
 
 <h1 class="letters"> We're all Doomed and I Quit - Director from London</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Isn't it obvious, we're all doomed.</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Proselytise and pray.</p>
 
  <div class="letter">
@@ -22,7 +22,7 @@ legacySource: "uk/letters/satansfootsoldiers_resign.asp"
           <p>If it isn't obvious already then I should come out with it in a more roundabout way. I resign. Its all over, I quit. I'm getting out of here and looking for a place to proselytise and pray for absolution. I suggest you do the same swiftly. </p>
           <p>Don't ever say I didn't warn you. Be gone and seek Gaia. </p>
           <p>Goodbye, L. </p>
-          <p><img height="64" src="/inc_images/images/resigned/satansfootsoldiers_sig.gif" width="116"></p>
+          <p><img src="/images/satansfootsoldiers_sig.gif" alt="Satansfootsoldiers sig" width="116" height="64" loading="lazy" decoding="async"></p>
 
 </div>
 

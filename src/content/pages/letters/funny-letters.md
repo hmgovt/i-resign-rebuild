@@ -111,7 +111,7 @@ legacySource: "uk/letters/funny-letters.asp"
           <ul>
         <li><a href="/letters/yousucks-resign/">Singaporean employee criticises boss, idiot wife.</a>
           <br/>
-          <em>"You sucks <img src="../../images/oops.gif" width="113" height="10" border="0" alt="Ooops. Company Name"> & you stink like rotten pig."<br />
+          <em>"You sucks  & you stink like rotten pig."<br />
           </em></li>
 <li><a href="/letters/blackmail-resign/">Arseholes Squeezed Out Edinburgh Software Engineer</a>
           <br/>

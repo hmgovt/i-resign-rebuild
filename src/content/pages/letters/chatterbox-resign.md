@@ -7,9 +7,9 @@ legacySource: "uk/letters/chatterbox_resign.asp"
 
 <h1 class="letters"> Librarian from Kingston, Surrey, Can't Stand the Talking</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  In this day and age nobody respects the rules any more. In a library, people are supposed to be quiet. Silence is golden as my father always used to say and there is a lot of merit in that. My husband Dennis always talks too much and I'm always telling him to desist from his idle tittle-tattle. Silence is golden Dennis. People nowadays come in to the library and think they can treat it how they like, all that hollering and whooping. Doesn't anyone have any manners anymore?</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
 
  My husband Dennis and I are going on a holiday to Eastbourne
 </p>
@@ -25,7 +25,7 @@ legacySource: "uk/letters/chatterbox_resign.asp"
           <p>I do hope that everything works out satisfactorily and that people once again learn to respect the sanctity of the library. It is indeed a place for quiet reflection. I've persuaded Dennis to give up that mutt Reggie to a home for a while whilst we visit my mother in Eastbourne. You know, I haven't seen her since Christmas last year and there is so much to catch up on. She will have so much to tell me whereas I, who try and carry on in my own quiet way, will sit there, be a dutiful daughter and listen to her. </p>
           <p>All the best Beverly </p>
           <p>Regards <br/>
-              <img height="64" src="/inc_images/images/resigned/chatterbox_sig.gif" width="116"></p>
+              <img src="/images/chatterbox_sig.gif" alt="Chatterbox sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

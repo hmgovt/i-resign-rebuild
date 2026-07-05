@@ -7,9 +7,9 @@ legacySource: "uk/letters/survive_resign.asp"
 
 <h1 class="letters"> Bored Engineer from Edinburgh Will Survive </h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  I am so bored I could shoot myself</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
  Dunno! But think, I am moving away from this retirement home to a place with better scenery.</p>
 
  <div class="letter">
@@ -63,7 +63,7 @@ legacySource: "uk/letters/survive_resign.asp"
   ........more money!!!!! </p>
           <p>- I Will Resign!!!!!!!!!!!!!! </p>
           <p>Regards, </p>
-          <p><img height="64" src="/inc_images/images/resigned/survive_sig.gif" width="116"></p>
+          <p><img src="/images/survive_sig.gif" alt="Survive sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

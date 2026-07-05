@@ -7,9 +7,9 @@ legacySource: "uk/letters/dilbert_resign.asp"
 
 <h1 class="letters"> Network Admin from Las Cruces, Sticks to Dilbert Principle </h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  Because my boss was a twit, and I found another job at twice the pay</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
 
  Network Admin for someone I like</p>
   <div class="letter">
@@ -25,7 +25,7 @@ legacySource: "uk/letters/dilbert_resign.asp"
 		  <p><strong>3. </strong> When you borrowed the digital camera to "take pictures of your mothers b-day", you neglected to mention that you were going to take pictures of yourself in the mirror nude. Then you forgot to erase them like the techno-moron you really are. Suffice it to say I have never seen such odd acts with a ketchup bottle, but I assure you that those have been copied and kept in safe places pending the authoring of a glowing letter of recommendation. (Try to use a spell check please, I hate having to correct your mistakes.) </p>
 		  <p>Thank you for your time, and I expect the letter of recommendation on my desk by 8:00 am tomorrow. One word of this to anybody, and all of your little twisted repugnant obsessions will be open to the public. Never fuck with your sys admin, because they know what you do with all your free time. </p>
 		  <p>Sincerely, </p>
-		  <p><img height="64" src="/inc_images/images/resigned/dilbert_sig.gif" width="116"></p>
+		  <p><img src="/images/dilbert_sig.gif" alt="Dilbert sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

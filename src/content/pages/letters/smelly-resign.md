@@ -7,9 +7,9 @@ legacySource: "uk/letters/smelly_resign.asp"
 
 <h1 class="letters"> Hyper-Olfactory Secretary from London Resigns Over Fart</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  I couldn't stand the smell</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
 
  Breathe again
 </p>
@@ -22,7 +22,7 @@ legacySource: "uk/letters/smelly_resign.asp"
           <p>I mean, I am a reasonable woman and I don't want to discriminate against people that suffer from this terrible affliction but what are we to do? I know when the MD's wife brings her border terrier in to the office she pretends that the smell he's made doesn't exist but that's no reason to conveniently ignore Irene's very smelly smells. We have complained repeatedly to no avail. </p>
           <p>So I go now to fresh fields and pastures new: methane-farting cows there may be but certainly a lot more air for the stench to waft about in. </p>
           <p>Regards </p>
-          <p><img height="64" src="/inc_images/images/resigned/smelly_sig.gif" width="116"></p>
+          <p><img src="/images/smelly_sig.gif" alt="Smelly sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

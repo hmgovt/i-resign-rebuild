@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://i-resign-rebuild.tim-snaith.workers.dev/sitemap.xml

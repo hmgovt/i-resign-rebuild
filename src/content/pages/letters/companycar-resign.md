@@ -8,9 +8,9 @@ legacySource: "uk/letters/companycar_resign.asp"
 <h1 class="letters"> Money Talks to Business Development Director from London</h1>
 
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  I was offered another job with a better car than my boss's</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
 
  Going to work for a competitor who is going to double my salary
 </p>
@@ -21,7 +21,7 @@ legacySource: "uk/letters/companycar_resign.asp"
           <p>Anyway, take this as written notice. I'm off; outta here, following my yellow brick road (in a Mercedes Convertible) to pastures new and greener. I'm going to a bigger agency (don't ask me where - I don't need a reference) who are paying me even more money and who are kindly providing me with a whopper of an expenses account. Job satisfaction? Who needs it? Haven't you read The Bonfire of the Vanities? They're giving me a clothes allowance, a season ticket for Stamford Bridge and free corporate gym membership. Salubrious stuff I'm sure you'll agree. </p>
           <p>And so, at last, I must bid you a fond adieu. I'll miss your long-winded internal memos intensely although I'll never forgive you for sending me so few of them. Finally, I would certainly recommend a deodorant to you but I don't care enough. I wish you all the best for the future. </p>
           <p>Kind Regards </p>
-          <p><img height="64" src="/inc_images/images/resigned/companycar_sig.gif" width="116"></p>
+          <p><img src="/images/companycar_sig.gif" alt="Companycar sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 

@@ -7,9 +7,9 @@ legacySource: "uk/letters/amersham_resign.asp"
 
 <h1 class="letters"> Tube Drives Accountant from Amersham to Get New Job</h1>
 
-		  <p><img height="7" src="/images/bullet.gif" width="7"><strong>Why did you resign? </strong><br/>
+		  <p><strong>Why did you resign? </strong><br/>
  I can't stand the London Underground</p>
-		  <p> <img height="5" src="/images/clear.gif" width="1"><img height="7" src="/images/bullet.gif" width="7"><strong>What are you going to do next? </strong><br/>
+		  <p> <strong>What are you going to do next? </strong><br/>
 
 
 
@@ -28,7 +28,7 @@ legacySource: "uk/letters/amersham_resign.asp"
 	      <p>I'm sorry that I could never give an excuse for being late. Since Underground drivers are trained to lose the power of coherent speech after the words "delayed because" I never had any satisfactory answers myself. Whenever we were stuck in a tunnel the driver clammed up completely. If I was lucky, the lights went out, otherwise an old lady was certain to engage me in conversation about last night's episode of Sex and the City. </p>
 	      <p>Not even the proximity to a multitude of heaving sports bras can convince me to ever get on the Underground again. I will be working out my notice at home! </p>
 	      <p>Yours, </p>
-	      <p><img height="64" src="/inc_images/images/resigned/amersham_sig.gif" width="116"></p>
+	      <p><img src="/images/amersham_sig.gif" alt="Amersham sig" width="116" height="64" loading="lazy" decoding="async"></p>
 </div>
 
 
