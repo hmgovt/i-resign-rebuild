@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="Holiday Pay Calculator"
+  description="Work out how much holiday you have left, and what it's worth, before you resign."
+>
+  <h1 class="calculator">Holiday Pay Calculator</h1>
+  <p>The i-resign.com holiday pay calculator can help you in a couple of ways:</p>
+  <ol>
+    <li>Tell us how much holiday you're entitled to in your current holiday year, and we'll tell you how much you have left to take.</li>
+    <li>We'll also estimate the gross amount you'd be paid if you can't (or won't) take your full entitlement before you leave.</li>
+  </ol>
+  <p>You can find out more in the <a href="/resignationkit/holidaypay/">guide to holiday pay on resignation</a>.</p>
+
+  <form id="holiday-form">
+    <table>
+      <tr>
+        <td>Holiday year start date:</td>
+        <td><input type="date" id="hy-start" required /></td>
+      </tr>
+      <tr>
+        <td>Days holiday allowed per year:</td>
+        <td><input type="number" id="hy-allowance" min="0" step="0.5" required /></td>
+      </tr>
+      <tr>
+        <td>Days taken so far this year:</td>
+        <td><input type="number" id="hy-taken" min="0" step="0.5" required /></td>
+      </tr>
+      <tr>
+        <td>Days carried over from last year:</td>
+        <td><input type="number" id="hy-carried" min="0" step="0.5" value="0" /></td>
+      </tr>
+      <tr>
+        <td>Annual gross salary (£):</td>
+        <td><input type="number" id="hy-salary" min="0" step="1" required /></td>
+      </tr>
+      <tr>
+        <td>Last day of work:</td>
+        <td><input type="date" id="hy-lastday" required /></td>
+      </tr>
+    </table>
+    <button type="submit">Calculate</button>
+  </form>
+
+  <p id="hy-result" style="font-weight: bold;"></p>
+  <p style="font-size: 0.85rem; color: #5b5b5b;">
+    <strong>Disclaimer:</strong> this calculator is for guidance only. It assumes
+    1 holiday day = 1/365th of a year, matching the original i-resign.com tool.
+    Check your employment contract and your employer's actual holiday-year rules
+    for a definitive figure.
+  </p>
+
+  <script>
+    const form = document.getElementById('holiday-form') as HTMLFormElement;
+    const result = document.getElementById('hy-result') as HTMLParagraphElement;
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const start = new Date((document.getElementById('hy-start') as HTMLInputElement).value);
+      const lastDay = new Date((document.getElementById('hy-lastday') as HTMLInputElement).value);
+      const allowance = parseFloat((document.getElementById('hy-allowance') as HTMLInputElement).value);
+      const taken = parseFloat((document.getElementById('hy-taken') as HTMLInputElement).value);
+      const carried = parseFloat((document.getElementById('hy-carried') as HTMLInputElement).value || '0');
+      const salary = parseFloat((document.getElementById('hy-salary') as HTMLInputElement).value);
+
+      if ([start, lastDay].some((d) => isNaN(d.getTime())) || [allowance, taken, carried, salary].some(isNaN)) {
+        result.textContent = 'Please fill in every field.';
+        return;
+      }
+
+      const msPerDay = 1000 * 60 * 60 * 24;
+      const daysElapsed = (lastDay.getTime() - start.getTime()) / msPerDay;
+      const daysDue = Math.round((allowance * (daysElapsed / 365) - taken + carried) * 10) / 10;
+      const moneyDue = Math.round(((daysDue / 365) * salary) * 100) / 100;
+
+      if (daysDue >= 0) {
+        result.textContent = `You have ${daysDue} holiday day(s) left — a gross pro-rata value of £${moneyDue.toFixed(2)}.`;
+      } else {
+        result.textContent = `You've taken ${Math.abs(daysDue)} more day(s) than you're entitled to — equivalent to £${Math.abs(moneyDue).toFixed(2)}.`;
+      }
+    });
+  </script>
+</BaseLayout>

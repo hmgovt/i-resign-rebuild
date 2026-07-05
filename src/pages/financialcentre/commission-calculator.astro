@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="Commission Calculator"
+  description="Work out commission owed to you, whether it's a flat percentage or accumulative bands."
+>
+  <h1 class="calculator">Calculating the Commission Owed to You</h1>
+  <p>
+    Two calculators, ported from the original i-resign.com tool: a simple
+    flat-percentage calculation, and an accumulative one for banded
+    commission structures. For background, see the
+    <a href="/resignationkit/commission/">complete guide to commission on resignation</a>.
+  </p>
+
+  <h2>1. Simple commission</h2>
+  <p>If you're paid a flat percentage of sales.</p>
+  <table>
+    <tr>
+      <td>Commission percentage:</td>
+      <td><input type="number" id="simple-cp" step="0.01" min="0" /> %</td>
+    </tr>
+    <tr>
+      <td>Total sales (£):</td>
+      <td><input type="number" id="simple-ts" step="0.01" min="0" /></td>
+    </tr>
+  </table>
+  <button id="simple-calc">Calculate simple commission</button>
+  <p id="simple-result" style="font-weight: bold;"></p>
+
+  <h2>2. Accumulative (banded) commission</h2>
+  <p>If your rate rises in bands as sales increase — e.g. 2% on the first £20,000, 3% on the next £20,000.</p>
+  <table>
+    <thead>
+      <tr><th></th><th>Band ceiling (£)</th><th>Rate (%)</th></tr>
+    </thead>
+    <tbody id="band-rows"></tbody>
+  </table>
+  <p>Total sales in the period (£): <input type="number" id="band-total" step="0.01" min="0" /></p>
+  <button id="band-calc">Calculate accumulative commission</button>
+  <p id="band-result" style="font-weight: bold; white-space: pre-line;"></p>
+
+  <p style="font-size: 0.85rem; color: #5b5b5b;">
+    <strong>Important:</strong> these figures are indicative only — don't base a
+    financial decision or a commission dispute on them alone.
+  </p>
+
+  <script>
+    const fmt = (n: number) => `£${n.toFixed(2)}`;
+
+    // --- Simple ---
+    document.getElementById('simple-calc')!.addEventListener('click', () => {
+      const cp = parseFloat((document.getElementById('simple-cp') as HTMLInputElement).value);
+      const ts = parseFloat((document.getElementById('simple-ts') as HTMLInputElement).value);
+      const out = document.getElementById('simple-result')!;
+      if (isNaN(cp) || isNaN(ts)) {
+        out.textContent = 'Please fill both fields with numeric values.';
+        return;
+      }
+      out.textContent = `Commission due: ${fmt((ts * cp) / 100)}`;
+    });
+
+    // --- Accumulative: 5 editable bands ---
+    const bandRows = document.getElementById('band-rows')!;
+    for (let i = 1; i <= 5; i++) {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td>Band ${i}</td>
+        <td><input type="number" step="0.01" min="0" class="band-ceiling" data-band="${i}" placeholder="${i === 5 ? 'no limit' : ''}" /></td>
+        <td><input type="number" step="0.01" min="0" class="band-rate" data-band="${i}" /></td>
+      `;
+      bandRows.appendChild(tr);
+    }
+
+    document.getElementById('band-calc')!.addEventListener('click', () => {
+      const total = parseFloat((document.getElementById('band-total') as HTMLInputElement).value);
+      const out = document.getElementById('band-result')!;
+      if (isNaN(total)) {
+        out.textContent = 'Please fill in total sales.';
+        return;
+      }
+      const ceilings = Array.from(document.querySelectorAll<HTMLInputElement>('.band-ceiling')).map((el) =>
+        el.value === '' ? null : parseFloat(el.value)
+      );
+      const rates = Array.from(document.querySelectorAll<HTMLInputElement>('.band-rate')).map((el) =>
+        el.value === '' ? null : parseFloat(el.value)
+      );
+
+      let remaining = total;
+      let floor = 0;
+      let due = 0;
+      const lines: string[] = [];
+      for (let i = 0; i < 5; i++) {
+        if (rates[i] == null) continue;
+        const ceiling = ceilings[i] == null ? Infinity : (ceilings[i] as number);
+        const bandAmount = Math.max(0, Math.min(remaining, ceiling - floor));
+        const bandDue = (bandAmount * (rates[i] as number)) / 100;
+        if (bandAmount > 0) {
+          lines.push(`Band ${i + 1}: ${fmt(bandAmount)} at ${rates[i]}% = ${fmt(bandDue)}`);
+          due += bandDue;
+          remaining -= bandAmount;
+        }
+        floor = ceiling;
+        if (remaining <= 0) break;
+      }
+      lines.push(`\nTotal commission due: ${fmt(due)}`);
+      out.textContent = lines.join('\n');
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { sectionMeta, toRoute } from '../lib/sections';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('pages');
+  const bySection = new Map<string, typeof entries>();
+  for (const e of entries) {
+    const list = bySection.get(e.data.section) ?? [];
+    list.push(e);
+    bySection.set(e.data.section, list);
+  }
+
+  return entries
+    // These get a hand-built interactive page instead (see
+    // src/pages/financialcentre/*.astro) — skip here to avoid a
+    // duplicate-route build error.
+    .filter((e) => !(e.data.section === 'financialcentre' && /(^|\/)holidaycalc$/.test(e.slug)))
+    .map((entry) => {
+      const route = toRoute(entry.slug);
+      const isIndex = route === entry.data.section;
+      const siblings = isIndex
+        ? (bySection.get(entry.data.section) ?? []).filter((s) => s.slug !== entry.slug)
+        : [];
+      return {
+        params: { slug: route || undefined },
+        props: { entry, siblings },
+      };
+    });
+}
+
+const { entry, siblings } = Astro.props;
+const { Content } = await entry.render();
+---
+<BaseLayout title={entry.data.title} description={entry.data.description}>
+  <Content />
+  {siblings.length > 0 && (
+    <>
+      <hr />
+      <h2>More in {sectionMeta(entry.data.section).title}</h2>
+      <ul>
+        {siblings.map((s: any) => (
+          <li><a href={`/${toRoute(s.slug)}/`}>{s.data.title}</a></li>
+        ))}
+      </ul>
+    </>
+  )}
+</BaseLayout>

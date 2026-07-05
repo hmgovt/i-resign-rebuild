@@ -1,0 +1,74 @@
+---
+import { sections } from '../lib/sections';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · i-resign.com</title>
+    {description && <meta name="description" content={description} />}
+    <style>
+      :root {
+        --ink: #1a1a1a;
+        --muted: #5b5b5b;
+        --accent: #a4001d;
+        --bg: #fdfcfa;
+        --border: #e4ddd3;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6; }
+      a { color: var(--accent); }
+      header.site {
+        border-bottom: 3px solid var(--ink);
+        padding: 1.25rem 1.5rem;
+      }
+      header.site .wrap {
+        max-width: 960px; margin: 0 auto; display: flex; align-items: baseline;
+        justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
+      }
+      header.site .brand { font-size: 1.4rem; font-weight: 800; text-decoration: none; color: var(--ink); }
+      header.site .tag { color: var(--muted); font-size: 0.9rem; }
+      nav.sections {
+        max-width: 960px; margin: 0 auto; padding: 0.75rem 1.5rem;
+        display: flex; flex-wrap: wrap; gap: 0.9rem; font-size: 0.9rem;
+        border-bottom: 1px solid var(--border);
+      }
+      nav.sections a { text-decoration: none; color: var(--ink); }
+      nav.sections a:hover { color: var(--accent); }
+      main { max-width: 780px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+      main :global(h1) { font-size: 1.9rem; margin-bottom: 0.25rem; }
+      main :global(ul), main :global(ol) { padding-left: 1.3rem; }
+      main :global(table) { border-collapse: collapse; margin: 1rem 0; }
+      main :global(td), main :global(th) { border: 1px solid var(--border); padding: 0.4rem 0.6rem; }
+      footer.site {
+        border-top: 1px solid var(--border); padding: 1.5rem; text-align: center;
+        color: var(--muted); font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap">
+        <a class="brand" href="/">i-resign.com</a>
+        <span class="tag">Where someone just quit your next job</span>
+      </div>
+    </header>
+    <nav class="sections">
+      {sections.map((s) => <a href={`/${s.slug}/`}>{s.title}</a>)}
+    </nav>
+    <main>
+      <slot />
+    </main>
+    <footer class="site">
+      <p>Rebuilt from the original i-resign.com archive. Staging build — content and tools in progress.</p>
+    </footer>
+  </body>
+</html>

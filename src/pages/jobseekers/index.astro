@@ -1,0 +1,15 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const entries = (await getCollection('pages')).filter((e) => e.data.section === 'jobseekers');
+---
+<BaseLayout title="Job Seekers" description="CVs, interviews and finding what's next.">
+  <h1>Job Seekers</h1>
+  <p>CVs, interview prep, and advice on finding what's next.</p>
+  <ul>
+    {entries.map((e) => (
+      <li><a href={`/${e.slug}/`}>{e.data.title}</a></li>
+    ))}
+  </ul>
+</BaseLayout>

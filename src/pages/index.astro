@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { sections } from '../lib/sections';
+---
+<BaseLayout title="Home" description="i-resign.com — resignation letters, career advice and tools for people thinking about quitting.">
+  <h1>Where someone just quit your next job.</h1>
+  <p>
+    i-resign.com has been helping people resign with a bit more style since 2000 —
+    resignation letter templates, notice-period guidance, and the calculators
+    you need before you hand it in. This is a staging rebuild of the original
+    site's content and tools.
+  </p>
+  <ul>
+    {sections.filter((s) => s.slug !== 'home').map((s) => (
+      <li><a href={`/${s.slug}/`}><strong>{s.title}</strong></a> — {s.description}</li>
+    ))}
+  </ul>
+</BaseLayout>

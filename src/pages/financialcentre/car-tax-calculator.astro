@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { TAX_YEAR } from '../../lib/uktax';
+---
+<BaseLayout
+  title="UK Company Car Tax Calculator"
+  description="Calculate the Benefit in Kind tax on a company car using current HMRC CO2 bands."
+>
+  <h1 class="calculator">UK Company Car Tax Calculator ({TAX_YEAR})</h1>
+  <p>
+    Work out the tax on a company car using HMRC's current Benefit in Kind (BIK)
+    percentages. Rates have shifted a great deal since the original i-resign.com
+    calculator (2001/02 rules) — electric cars in particular are taxed far more
+    lightly now.
+  </p>
+
+  <form id="car-form">
+    <table>
+      <tr>
+        <td>P11D value (list price incl. VAT and options, £):</td>
+        <td><input type="number" id="p11d" min="0" step="1" required /></td>
+      </tr>
+      <tr>
+        <td>Fuel type:</td>
+        <td>
+          <select id="fuel">
+            <option value="petrol">Petrol / conventional hybrid</option>
+            <option value="diesel">Diesel</option>
+            <option value="phev">Plug-in hybrid (PHEV)</option>
+            <option value="electric">Fully electric</option>
+          </select>
+        </td>
+      </tr>
+      <tr id="co2-row">
+        <td>CO2 emissions (g/km):</td>
+        <td><input type="number" id="co2" min="0" step="1" value="0" /></td>
+      </tr>
+      <tr id="range-row" style="display:none;">
+        <td>Electric-only range (miles):</td>
+        <td><input type="number" id="erange" min="0" step="1" value="0" /></td>
+      </tr>
+      <tr id="rde2-row" style="display:none;">
+        <td>Diesel meets RDE2 standard?</td>
+        <td><input type="checkbox" id="rde2" checked /> (uncheck if it doesn't — adds a 4-point supplement)</td>
+      </tr>
+      <tr>
+        <td>Your income tax rate:</td>
+        <td>
+          <select id="rate">
+            <option value="0.2">20% (basic rate)</option>
+            <option value="0.4">40% (higher rate)</option>
+            <option value="0.45">45% (additional rate)</option>
+          </select>
+        </td>
+      </tr>
+    </table>
+    <button type="submit">Calculate</button>
+  </form>
+
+  <div id="car-result" style="display:none; font-weight: bold;"></div>
+
+  <p style="font-size: 0.85rem; color: #5b5b5b;">
+    <strong>Disclaimer:</strong> for guidance only, based on HMRC's published
+    {TAX_YEAR} appropriate-percentage tables. Doesn't cover classic cars, cars
+    without an approved CO2 figure, or fuel benefit charges. Consult a specialist
+    or your payroll department for a definitive figure.
+  </p>
+
+  <script>
+    import { carBenefitTax, type FuelType } from '../../lib/uktax';
+
+    const fuelSelect = document.getElementById('fuel') as HTMLSelectElement;
+    const co2Row = document.getElementById('co2-row') as HTMLTableRowElement;
+    const rangeRow = document.getElementById('range-row') as HTMLTableRowElement;
+    const rde2Row = document.getElementById('rde2-row') as HTMLTableRowElement;
+
+    function updateRows() {
+      const fuel = fuelSelect.value;
+      rangeRow.style.display = fuel === 'phev' ? '' : 'none';
+      rde2Row.style.display = fuel === 'diesel' ? '' : 'none';
+      co2Row.style.display = fuel === 'electric' ? 'none' : '';
+    }
+    fuelSelect.addEventListener('change', updateRows);
+    updateRows();
+
+    const fmt = (n: number) => `£${n.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+
+    document.getElementById('car-form')!.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const p11d = parseFloat((document.getElementById('p11d') as HTMLInputElement).value);
+      const fuelType = fuelSelect.value as FuelType;
+      const co2 = parseFloat((document.getElementById('co2') as HTMLInputElement).value || '0');
+      const erange = parseFloat((document.getElementById('erange') as HTMLInputElement).value || '0');
+      const rde2Checked = (document.getElementById('rde2') as HTMLInputElement).checked;
+      const rate = parseFloat((document.getElementById('rate') as HTMLSelectElement).value) as 0.2 | 0.4 | 0.45;
+
+      if (isNaN(p11d)) return;
+
+      const { bikPercent, annualBenefit, annualTax } = carBenefitTax({
+        p11d,
+        co2: fuelType === 'electric' ? 0 : co2,
+        fuelType,
+        electricRangeMiles: erange,
+        dieselNonRde2: fuelType === 'diesel' && !rde2Checked,
+        marginalTaxRate: rate,
+      });
+
+      document.getElementById('car-result')!.innerHTML = `
+        BIK rate: ${bikPercent}%<br/>
+        Taxable benefit: ${fmt(annualBenefit)} a year<br/>
+        Tax payable: ${fmt(annualTax)} a year (${fmt(annualTax / 12)} a month)
+      `;
+      document.getElementById('car-result')!.style.display = 'block';
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { TAX_YEAR } from '../../lib/uktax';
+---
+<BaseLayout
+  title="UK Lifestyle Calculator"
+  description="Tell us how much you spend, and we'll estimate the gross salary you'd need to cover it after tax and National Insurance."
+>
+  <h1 class="calculator">UK Lifestyle Calculator ({TAX_YEAR})</h1>
+  <p>
+    Tell us how much take-home pay you need every month to cover your outgoings,
+    and we'll work backwards to the gross salary that would give you that —
+    after income tax and National Insurance.
+  </p>
+
+  <form id="life-form">
+    <table>
+      <tr>
+        <td>Take-home pay you need per month (£):</td>
+        <td><input type="number" id="net-monthly" min="0" step="1" required /></td>
+      </tr>
+    </table>
+    <button type="submit">Calculate</button>
+  </form>
+
+  <div id="life-result" style="display:none; font-weight: bold;"></div>
+
+  <p style="font-size: 0.85rem; color: #5b5b5b;">
+    <strong>Disclaimer:</strong> for guidance only — England, Wales and Northern
+    Ireland rates ({TAX_YEAR}). Doesn't account for student loan repayments,
+    pension contributions or other deductions from pay.
+  </p>
+
+  <script>
+    import { grossForTargetNet } from '../../lib/uktax';
+
+    const fmt = (n: number) => `£${n.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+
+    document.getElementById('life-form')!.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const netMonthly = parseFloat((document.getElementById('net-monthly') as HTMLInputElement).value);
+      if (isNaN(netMonthly)) return;
+
+      const targetNetAnnual = netMonthly * 12;
+      const gross = grossForTargetNet(targetNetAnnual);
+
+      document.getElementById('life-result')!.innerHTML = `
+        To take home ${fmt(netMonthly)} a month, you'd need a gross annual
+        salary of about ${fmt(gross)} (${fmt(gross / 12)} a month).
+      `;
+      document.getElementById('life-result')!.style.display = 'block';
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,221 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout
+  title="Resignation Letter Generator"
+  description="Answer a few questions and get a personalised resignation letter — nine variants, ported from the original i-resign.com generator."
+>
+  <h1 class="letters">Resignation Letter Generator</h1>
+  <p>
+    Fill in your details, pick the situation that fits, and we'll put together a
+    letter you can copy, print or amend. Nothing you type here is sent anywhere —
+    the letter is generated in your browser.
+  </p>
+
+  <form id="gen-form">
+    <table>
+      <tr>
+        <td>What's the situation?</td>
+        <td>
+          <select id="rt" required>
+            <option value="short">Straight to the point</option>
+            <option value="move">Moving to another company</option>
+            <option value="waiver">Requesting a waiver of notice period</option>
+            <option value="college">Going back to college / university</option>
+            <option value="extension">Agreeing an extended notice period</option>
+            <option value="reduce">Requesting a shorter notice period</option>
+            <option value="contract">No written contract</option>
+            <option value="baby">Leaving to have a baby</option>
+            <option value="sickness">Leaving due to sickness</option>
+          </select>
+        </td>
+      </tr>
+      <tr><td>Your name:</td><td><input type="text" id="yourname" required /></td></tr>
+      <tr>
+        <td>Notice period:</td>
+        <td>
+          <select id="nperiod">
+            <option value="1">one week</option>
+            <option value="2">two weeks</option>
+            <option value="4" selected>four weeks</option>
+            <option value="6">six weeks</option>
+            <option value="8">eight weeks</option>
+            <option value="12">twelve weeks</option>
+          </select>
+        </td>
+      </tr>
+      <tr><td>Your job title:</td><td><input type="text" id="job_title" required /></td></tr>
+
+      <tr class="cond" data-for="extension"><td>Actual leaving date after extended notice:</td><td><input type="text" id="newdate_ext" placeholder="e.g. 14 March 2027" /></td></tr>
+      <tr class="cond" data-for="reduce"><td>The date you want to leave on:</td><td><input type="text" id="newdate_reduce" placeholder="e.g. 14 March 2027" /></td></tr>
+      <tr class="cond" data-for="baby"><td>Time before baby is due:</td><td><input type="text" id="pperiod" placeholder="e.g. 6 weeks" /></td></tr>
+      <tr class="cond" data-for="college"><td>Type of course:</td><td><input type="text" id="coursetype" placeholder="e.g. Master's" /></td></tr>
+      <tr class="cond" data-for="college"><td>Name of course:</td><td><input type="text" id="coursename" placeholder="e.g. Marine Biology" /></td></tr>
+
+      <tr><td>Recipient's title &amp; name (your boss):</td><td><input type="text" id="bossname" placeholder="e.g. Mr Smith" required /></td></tr>
+      <tr><td>Company name:</td><td><input type="text" id="companyname" required /></td></tr>
+      <tr><td>Company address:</td><td><input type="text" id="firmaddress" /></td></tr>
+      <tr><td>City:</td><td><input type="text" id="firmcity" /></td></tr>
+      <tr><td>State / county:</td><td><input type="text" id="firmregion" /></td></tr>
+      <tr><td>Postcode:</td><td><input type="text" id="post_code" /></td></tr>
+      <tr>
+        <td>Country:</td>
+        <td>
+          <select id="country">
+            <option value="1">United Kingdom</option>
+            <option value="98">United States</option>
+            <option value="12">Canada</option>
+            <option value="97">Australia</option>
+            <option value="0">Other</option>
+          </select>
+        </td>
+      </tr>
+    </table>
+    <button type="submit">Generate my letter</button>
+  </form>
+
+  <div id="letter-output" style="display:none;">
+    <hr />
+    <h2>Your letter</h2>
+    <div id="letter-box" style="border: 2px solid #e4ddd3; padding: 1.5rem; background: #fff;"></div>
+    <p>
+      <button id="copy-btn" type="button">Copy to clipboard</button>
+      <button id="print-btn" type="button">Print</button>
+    </p>
+    <p style="font-size: 0.85rem; color: #5b5b5b;">
+      Read it through, adjust anything that doesn't sound like you, and sign it before handing it over.
+    </p>
+  </div>
+
+  <script>
+    const rtSelect = document.getElementById('rt') as HTMLSelectElement;
+    const condRows = document.querySelectorAll<HTMLTableRowElement>('.cond');
+
+    function updateConditionalFields() {
+      const rt = rtSelect.value;
+      condRows.forEach((row) => {
+        row.style.display = row.dataset.for === rt ? '' : 'none';
+      });
+    }
+    rtSelect.addEventListener('change', updateConditionalFields);
+    updateConditionalFields();
+
+    const NOTICE_WORDS: Record<string, string> = {
+      '1': 'one week', '2': 'two weeks', '4': 'four weeks',
+      '6': 'six weeks', '8': 'eight weeks', '12': 'twelve weeks',
+    };
+
+    function val(id: string): string {
+      return (document.getElementById(id) as HTMLInputElement | HTMLSelectElement)?.value?.trim() ?? '';
+    }
+
+    function esc(s: string): string {
+      const d = document.createElement('div');
+      d.textContent = s;
+      return d.innerHTML;
+    }
+
+    function buildLetter(): string {
+      const rt = val('rt');
+      const yourname = val('yourname');
+      const notice = NOTICE_WORDS[val('nperiod')] ?? 'four weeks';
+      const jobTitle = val('job_title');
+      const boss = val('bossname');
+      const company = val('companyname');
+      const address = val('firmaddress');
+      const city = val('firmcity');
+      const region = val('firmregion');
+      const postcode = val('post_code');
+      const country = val('country');
+      const newdateExt = val('newdate_ext');
+      const newdateReduce = val('newdate_reduce');
+      const pperiod = val('pperiod');
+      const courseType = val('coursetype');
+      const courseName = val('coursename');
+
+      let addressBlock = `<p>${esc(company)}<br/>`;
+      if (address) addressBlock += `${esc(address)}<br/>`;
+      if (city) addressBlock += `${esc(city)}<br/>`;
+      if (region && region !== city) {
+        addressBlock += esc(region) + ' ';
+        if (country === '1') addressBlock += '<br/>';
+      }
+      if (postcode) addressBlock += `${esc(postcode)}<br/>`;
+      addressBlock += '</p>';
+
+      const today = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+
+      let body = '';
+      switch (rt) {
+        case 'move':
+          body = `<p>As required by my contract of employment, I hereby give you ${notice} notice of my intention to leave my position as ${esc(jobTitle)}.</p>
+<p>I have decided that it is time to move on and I have accepted a position elsewhere. This was not an easy decision and took a lot of consideration. However, I am confident that my new role will help me to move towards some of the goals I have for my career.</p>
+<p>Please be assured that I will do all I can to assist in the smooth transfer of my responsibilities before leaving.</p>
+<p>I wish both you and ${esc(company)} every good fortune and I would like to thank you for having me as part of your team.</p>`;
+          break;
+        case 'waiver':
+          body = `<p>As required by my contract of employment, I hereby give you notice of my intention to leave my position as ${esc(jobTitle)}.</p>
+<p>I have decided that it is time to move on and I have accepted a position elsewhere. This was not an easy decision and took a lot of consideration. However, I am confident that my new role will help me to move towards some of the goals I have for my career.</p>
+<p>I understand that my notice period is ${notice} but I would like to join my new employer at the earliest date. Therefore, I request that you waive this notice period and relieve me of my duties immediately. Please be assured that I will do all I can to assist in the smooth transfer of my responsibilities before leaving.</p>
+<p>I wish both you and ${esc(company)} every good fortune and I would like to thank you for having me as part of your team.</p>`;
+          break;
+        case 'college':
+          body = `<p>As required by my contract of employment, I hereby give you ${notice} notice of my intention to leave my position as ${esc(jobTitle)}.</p>
+<p>I have decided to realise my professional and personal goals by accepting a formal offer to study for a ${esc(courseType)} in ${esc(courseName)}. This was not an easy decision and took a lot of consideration but I believe it is an exciting step forward and one that I hope you will understand and support. Please be assured that I will do all I can to assist in the smooth transfer of my responsibilities before leaving.</p>
+<p>Should you have any need for my skills in the area of ${esc(courseName)}, I would of course consider returning once I have completed my studies. In the meantime, I wish both you and ${esc(company)} every good fortune and I would like to thank you once again for having me as part of your team.</p>`;
+          break;
+        case 'extension':
+          body = `<p>Further to our recent meeting, I write to confirm both my resignation and our agreement about the proposed extension of my notice period.</p>
+<p>I agree that the critical nature of my role here means that the time required to transfer my responsibilities may exceed the contractual notice period of ${notice}. I will now leave ${esc(company)} on ${esc(newdateExt)}. I understand that my salary (and other benefits) will be calculated to take account of this arrangement.</p>`;
+          break;
+        case 'reduce':
+          body = `<p>I write to confirm that I am resigning from my position as ${esc(jobTitle)}.</p>
+<p>I have decided that it is time to move on and I have accepted a position elsewhere. This was not an easy decision and took a lot of consideration. However, I am confident that my new role will help me to move towards some of the goals I have for my career.</p>
+<p>My contract of employment requires that I work here for a further ${notice} from the day I give notice. However, I wish to request that you release me at an earlier date because my new employer wants me to be able to start work on ${esc(newdateReduce)}. Please be assured that I will do all I can to assist in the smooth transfer of my responsibilities before leaving.</p>
+<p>I wish both you and ${esc(company)} every good fortune and I would like to thank you for having me as part of your team.</p>
+<p>I look forward to hearing from you.</p>`;
+          break;
+        case 'contract':
+          body = `<p>I write to confirm that I am resigning from my position as ${esc(jobTitle)}.</p>
+<p>Although there is no written contract of employment between us, I accept that we have a verbal agreement and that my notice period stands at ${notice}. Please be assured that I will do all I can to assist in the smooth transfer of my responsibilities before leaving.</p>
+<p>I wish both you and ${esc(company)} every good fortune and I would like to thank you for having me as part of your team.</p>`;
+          break;
+        case 'baby':
+          body = `<p>As required by my contract of employment, I hereby give you ${notice} notice of my intention to leave my position as ${esc(jobTitle)}.</p>
+<p>I'm now only ${esc(pperiod)} away from the birth of my new baby and although I understand that I could return to work after my maternity leave, I have decided against this.</p>
+<p>This was not an easy decision and took a lot of consideration. However, please be assured that I will do all I can to assist in the smooth transfer of my responsibilities before leaving.</p>
+<p>I wish both you and ${esc(company)} every good fortune and I would like to thank you for having me as part of your team.</p>`;
+          break;
+        case 'sickness':
+          body = `<p>As required by my contract of employment, I hereby give you ${notice} notice of my intention to leave my position as ${esc(jobTitle)}.</p>
+<p>As you know, I have been very unwell for some time now and as a consequence, feel that I am unable to work for ${esc(company)} any longer.</p>
+<p>This was not an easy decision and took a lot of consideration. However, please be assured that I will do all I can to assist in the smooth transfer of my responsibilities before leaving.</p>
+<p>I wish both you and ${esc(company)} every good fortune and I would like to thank you for having me as part of your team.</p>`;
+          break;
+        default:
+          body = `<p>As required by my contract of employment, I hereby give you ${notice} notice of my intention to leave my position as ${esc(jobTitle)}.</p>
+<p>I wish both you and ${esc(company)} every good fortune and I would like to thank you for having me as part of your team.</p>`;
+      }
+
+      return `${addressBlock}<p>${today}</p><p>Dear ${esc(boss)},</p>${body}<p>Yours sincerely,</p><p>&nbsp;</p><p>${esc(yourname)}</p>`;
+    }
+
+    document.getElementById('gen-form')!.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const html = buildLetter();
+      const box = document.getElementById('letter-box')!;
+      box.innerHTML = html;
+      document.getElementById('letter-output')!.style.display = 'block';
+      box.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('copy-btn')!.addEventListener('click', async () => {
+      const box = document.getElementById('letter-box')!;
+      await navigator.clipboard.writeText(box.innerText);
+    });
+
+    document.getElementById('print-btn')!.addEventListener('click', () => {
+      window.print();
+    });
+  </script>
+</BaseLayout>

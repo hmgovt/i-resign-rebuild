@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { TAX_YEAR } from '../../lib/uktax';
+---
+<BaseLayout
+  title="UK Salary Calculator"
+  description="Work out annual, monthly and weekly take-home pay on any UK gross salary, using current income tax and National Insurance rates."
+>
+  <h1 class="calculator">UK Salary Calculator ({TAX_YEAR})</h1>
+  <p>Enter a gross salary — your current one, or one you're considering — and we'll estimate income tax, National Insurance and take-home pay.</p>
+
+  <form id="tax-form">
+    <table>
+      <tr>
+        <td>Gross annual salary (£):</td>
+        <td><input type="number" id="gross" min="0" step="1" required /></td>
+      </tr>
+    </table>
+    <button type="submit">Calculate</button>
+  </form>
+
+  <div id="tax-result" style="display:none;">
+    <table>
+      <thead><tr><th></th><th>Annually</th><th>Monthly</th><th>Weekly</th></tr></thead>
+      <tbody id="tax-rows"></tbody>
+    </table>
+  </div>
+
+  <p style="font-size: 0.85rem; color: #5b5b5b;">
+    <strong>Disclaimer:</strong> for guidance only — England, Wales and Northern
+    Ireland rates ({TAX_YEAR}); Scotland sets its own income tax bands. Doesn't
+    account for student loan repayments, marriage allowance, pension
+    contributions or salary sacrifice. Consult a specialist before making
+    financial decisions.
+  </p>
+
+  <script>
+    import { calculateTax } from '../../lib/uktax';
+
+    const fmt = (n: number) => `£${n.toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+
+    document.getElementById('tax-form')!.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const gross = parseFloat((document.getElementById('gross') as HTMLInputElement).value);
+      if (isNaN(gross)) return;
+
+      const result = calculateTax(gross);
+      const rows: Array<[string, number]> = [
+        ['Gross income', result.grossAnnual],
+        ['Tax-free personal allowance', result.personalAllowance],
+        ['Taxable income', result.taxableIncome],
+        ['Income tax', result.incomeTax],
+        ['National Insurance', result.nationalInsurance],
+        ['Net take-home', result.netAnnual],
+      ];
+      const tbody = document.getElementById('tax-rows')!;
+      tbody.innerHTML = rows
+        .map(([label, annual]) => {
+          const isTotal = label === 'Net take-home';
+          const tag = isTotal ? 'b' : 'span';
+          return `<tr${isTotal ? ' style="font-weight:bold;border-top:2px solid #1a1a1a;"' : ''}>
+            <td>${label}</td>
+            <td align="right">${fmt(annual)}</td>
+            <td align="right">${fmt(annual / 12)}</td>
+            <td align="right">${fmt(annual / 52)}</td>
+          </tr>`;
+        })
+        .join('');
+      document.getElementById('tax-result')!.style.display = 'block';
+    });
+  </script>
+</BaseLayout>
