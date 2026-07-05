@@ -147,6 +147,11 @@ def rewrite_link(href: str, current_section: str) -> str:
 def clean_body(block: str, section: str) -> str:
     block = ssi_re.sub("", block)
     block = skip_anchor_re.sub("", block)
+    # Legacy templates tab/space-indent nested <div>s. CommonMark treats
+    # any line indented 4+ columns as a literal code block, which swallows
+    # whole sections into <pre><code> instead of parsing them as HTML.
+    # HTML doesn't care about indentation, so strip it.
+    block = "\n".join(line.lstrip(" \t") for line in block.split("\n"))
 
     def _link_sub(m):
         return 'href="' + rewrite_link(m.group(1), section) + '"'

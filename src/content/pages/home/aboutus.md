@@ -51,18 +51,18 @@ Facts</b></p>
 <p><br>
 </p>
 <ul>
-	<li><p>I-resign.com
-	is currently visited by 150,000 unique users per month</p>
-	</li><li><p>The
-	site serves in excess of 1 million page impressions per month</p>
-	</li><li><p>Just
-	over 50% of users are from the UK, 24% from the US, 9% from Canada,
-	9% from Australia and 6% from India</p>
-	</li><li><p>Over
-	6,000 people a month tell I-resign.com about the jobs they just quit</p>
-	</li><li><p>I-resign.com
-	is within the 40,000 most popular websites in the world according to
-	Alexa.com</p>
+<li><p>I-resign.com
+is currently visited by 150,000 unique users per month</p>
+</li><li><p>The
+site serves in excess of 1 million page impressions per month</p>
+</li><li><p>Just
+over 50% of users are from the UK, 24% from the US, 9% from Canada,
+9% from Australia and 6% from India</p>
+</li><li><p>Over
+6,000 people a month tell I-resign.com about the jobs they just quit</p>
+</li><li><p>I-resign.com
+is within the 40,000 most popular websites in the world according to
+Alexa.com</p>
 </li></ul>
 <p><br>
 </p>

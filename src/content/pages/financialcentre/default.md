@@ -8,11 +8,11 @@ legacySource: "uk/financialcentre/default.asp"
 <h1 class="calculator">Financial Tools</h1>
 
 <ul>
-  <li><a href="/financialcentre/holidaycalc/"><b>Holiday Pay Calculator</b></a> — how much holiday you have left, and what it's worth.</li>
-  <li><a href="/financialcentre/commission-calculator/"><b>Commission Calculator</b></a> — simple and banded/accumulative commission owed to you.</li>
-  <li><a href="/financialcentre/tax-calculator/"><b>UK Salary Calculator</b></a> — take-home pay after income tax and National Insurance, rebuilt with 2026/27 rates.</li>
-  <li><a href="/financialcentre/car-tax-calculator/"><b>UK Company Car Tax Calculator</b></a> — Benefit in Kind tax, rebuilt with current HMRC CO2 bands.</li>
-  <li><a href="/financialcentre/lifestyle-calculator/"><b>UK Lifestyle Calculator</b></a> — the gross salary you'd need for a given take-home amount.</li>
+<li><a href="/financialcentre/holidaycalc/"><b>Holiday Pay Calculator</b></a> — how much holiday you have left, and what it's worth.</li>
+<li><a href="/financialcentre/commission-calculator/"><b>Commission Calculator</b></a> — simple and banded/accumulative commission owed to you.</li>
+<li><a href="/financialcentre/tax-calculator/"><b>UK Salary Calculator</b></a> — take-home pay after income tax and National Insurance, rebuilt with 2026/27 rates.</li>
+<li><a href="/financialcentre/car-tax-calculator/"><b>UK Company Car Tax Calculator</b></a> — Benefit in Kind tax, rebuilt with current HMRC CO2 bands.</li>
+<li><a href="/financialcentre/lifestyle-calculator/"><b>UK Lifestyle Calculator</b></a> — the gross salary you'd need for a given take-home amount.</li>
 </ul>
 
 <p><em>Not yet rebuilt:</em> the US federal tax estimator — the original was

@@ -8,7 +8,7 @@ legacySource: "uk/home/terms.asp"
 <h1 class="home">Terms and Conditions of Use</h1>
 
 
-  <p>This
+<p>This
 website ("Website") is owned and operated by I-resign.com
 Limited ("The Company") and is made available to you on
 the following terms and conditions ("T&amp;Cs"). By using
@@ -59,12 +59,12 @@ I-resign.com Ltd or its third party suppliers. Use of the Website
 does not give you any proprietary rights in such materials.</p>
 <p>&nbsp;</p>
 <p><b>Registration,
-  User Information &amp; Data protection </b></p>
+User Information &amp; Data protection </b></p>
 <p>Data
 protection and our use of personal information supplied by Users of
 this site is governed by our <a href="/home/privacy/">privacy policy</a>. </p>
 <p><br>
-  <b>User
+<b>User
 Content</b></p>
 <p>Users are
 responsible for their communications and postings, including, but not
@@ -122,7 +122,7 @@ at the rates in effect when the charges are incurred. For the purposes of advert
 Services the minimum sum specified by us. The Company will then be
 entitled to deduct any fees incurred by you from such sum.</p>
 <p><br>
-  You must
+You must
 provide us with complete and accurate payment information. you can
 pay by either credit or debit card. By submitting credit or debit
 card payment details to The Company you warrant that you are entitled
@@ -139,7 +139,7 @@ time. A contract with you for receipt of the Services and / or Shop will come in
 effect when The Company sends you an email confirming your payment
 details.</p>
 <p><br>
-  There is
+There is
 no specific time limit applying to your use of the Services / Shop in these
 terms and conditions. However, The Company reserves the right to
 suspend or terminate your access to the Services / Shop if you breach these
@@ -150,7 +150,7 @@ Company will charge you in British Pounds Sterling or Euros or United
 States Dollars, depending on the service and your country of
 residence. you may also have to pay any applicable local taxes.</p>
 <p><br>
-  Subject to
+Subject to
 the remainder of this clause, The Company will refund you any money
 deposited in your account within 30 days of the date of termination
 of your subscription or of your access to the  Services.
@@ -173,7 +173,7 @@ purpose.</p>
 Company may also charge you a reasonable sum to cover its
 administrative costs in processing any request for a refund.</p>
 <p><br>
-  <b>The
+<b>The
 Company's Liability</b></p>
 <p>The
 Company does not guarantee that Job Seekers will be hired or that
@@ -185,14 +185,14 @@ The Company is not liable for any act or omission by an Employer or
 Job Seeker. You are solely responsible for the form, content and
 accuracy of any User Content.</p>
 <p><br>
-  The
+The
 company does not warrant that the Website will operate error-free or
 that the website and its server are free of computer viruses or other
 harmful mechanisms. If your use of the Website results in the need
 for servicing or replacing equipment or data, the company is not
 responsible for those costs.</p>
 <p><br>
-  The
+The
 Website and Services are provided on an "as is" basis
 without any warranties of any kind. The Company, to the fullest
 extent permitted by law, disclaims all warranties, whether express or
@@ -202,7 +202,7 @@ warranties about the accuracy, reliability, completeness, or
 timeliness of the material, services, software, text, graphics, and
 links.</p>
 <p><br>
-  <b>Indemnity</b></p>
+<b>Indemnity</b></p>
 <p>You
 promise not to sue the Company and hereby waive any and all claims
 against the Company from any liability arising out of or related to
@@ -233,12 +233,12 @@ and the material, whether based on warranty, contract, tort, or any
 other legal theory, and whether or not the company is advised of the
 possibility of such damages.</p>
 <p><br>
-  <b>Termination</b></p>
+<b>Termination</b></p>
 <p>The
 Company reserves the right, at its sole discretion, to terminate your
 use of the Website at any time for any reason.</p>
 <p><br>
-  <b>Law and
+<b>Law and
 Jurisdiction</b></p>
 <p>Where the
 Site and/or the Interactive Services are accessed from England or
